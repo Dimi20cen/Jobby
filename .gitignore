@@ -1,0 +1,13 @@
+data/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+frontend/openapi.json
+# Personal CV content, profile and photo stay local
+backend/jobby/cv_generation/content/
+backend/jobby/cv_generation/profiles/
+backend/jobby/cv_generation/assets/

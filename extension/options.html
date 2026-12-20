@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobby Capture Options</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="options-page">
+  <main class="options-card">
+    <header class="popup-header">
+      <img src="logo.svg" alt="Jobby" class="brand-mark">
+      <h1>Capture extension settings</h1>
+    </header>
+
+    <form id="optionsForm" class="form-stack">
+      <label class="field">
+        <span>Backend API URL</span>
+        <input id="backendBaseUrl" type="url" placeholder="http://localhost:8002">
+      </label>
+
+      <label class="field">
+        <span>Dashboard URL</span>
+        <input id="dashboardUrl" type="url" placeholder="http://localhost:5173">
+      </label>
+
+      <label class="field">
+        <span>Default CV text</span>
+        <textarea id="defaultCvText" rows="14" placeholder="Paste your reusable CV base here."></textarea>
+      </label>
+
+      <div class="button-row">
+        <button id="saveOptionsBtn" type="submit" class="primary">Save settings</button>
+        <button id="resetOptionsBtn" type="button" class="secondary">Reset defaults</button>
+      </div>
+    </form>
+
+    <p id="optionsStatus" class="status" aria-live="polite"></p>
+  </main>
+
+  <script src="options.js"></script>
+</body>
+</html>
